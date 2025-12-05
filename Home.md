@@ -14,17 +14,17 @@ It provides:
 
 ## Wiki Navigation
 
-1. Problem Definition
+1. [[Problem Definition]]
 
-2. Data Understanding & Preprocessing
+2. [[Data Understanding & Preprocessing]]
 
-3. Exploratory Data Analysis (EDA)
+3. [[Exploratory Data Analysis (EDA)]]
 
-4. Modeling & Evaluation
+4. [[Modeling & Evaluation]]
 
-5. Feature Importance & Insights
+5. [[Feature Importance & Insights]]
 
-6. Risk Flagging System
+6. [[Risk Flagging System]]
 
 
 
